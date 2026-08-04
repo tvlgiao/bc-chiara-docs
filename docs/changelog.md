@@ -4,6 +4,13 @@
     If you encounter any issues, please <a href="https://papathemes.com/contact-us/">report to us</a>. You can always <a href="https://support.bigcommerce.com/s/article/Marketplace-Theme-Updates#restore">restore the ealier theme version</a>, check this <a href="https://youtu.be/eZdmudDUrQE">video</a> for instruction.
 </div>
 
+## 2.8.0 (08-04-2026)
+- Add BigCommerce Featured Promotions: promotion callouts on product cards and the product page, with a Theme Editor group under Products to switch them off and to set their colours
+- Add BigCommerce Backorders Phase 1.1 messaging: backordered and ready-to-ship quantities, availability prompt, backorder message and sell-limit blocking on the product page, in the cart, mini-cart and added-to-cart modal, and in account order details
+- Hide a "ship today" shipping countdown when the requested quantity exceeds ship-ready stock
+- [CORNERSTONE] Dispatch an event on productOptionsChanged (#2400)
+- [CORNERSTONE] Fix: swap content/data keys in onProductOptionsChanged event detail (#2640)
+
 ## 2.7.0 (01-20-2026)
 - fix: set full width and height for product image carousel main item img
 - Add keyword suggestions feature for quick search

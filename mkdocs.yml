@@ -1,4 +1,5 @@
 site_name: "BigCommerce Theme Chiara - User Guide"
+site_url: https://bc-chiara-docs.papathemes.com/
 nav:
 - Home: index.md
 - Theme Installation: installation.md
